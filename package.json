@@ -1,0 +1,25 @@
+{
+  "name": "velora-commerce-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Velora - AI-powered premium e-commerce platform built with React, Express, and MongoDB.",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
+    "build": "npm run build --workspace frontend",
+    "start": "npm run start --workspace backend",
+    "seed": "npm run seed --workspace backend",
+    "lint": "npm run lint --workspace frontend",
+    "install:all": "npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
