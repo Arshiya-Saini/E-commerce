@@ -12,3 +12,4 @@ coverage
 Thumbs.db
 backend/src/uploads/*
 !backend/src/uploads/.gitkeep
+package-lock.json
